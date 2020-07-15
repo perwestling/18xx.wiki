@@ -10,7 +10,7 @@ Welcome to the perwestling/18xx wiki!
 
 # Paused
 
-* [18SJ (Prototyp by Örjan Wennman)](https://github.com/perwestling/18xx/wiki/18SJ-(Prototyp:-%C3%96rjan-Wennman))
+* [18SJ (Prototype by Örjan Wennman)](https://github.com/perwestling/18xx/wiki/18SJ-(Prototyp:-%C3%96rjan-Wennman))
 
 # Considering to work on (in the future)
 
