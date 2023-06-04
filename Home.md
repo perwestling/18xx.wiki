@@ -1,19 +1,20 @@
 Welcome to the perwestling/18xx wiki!
 
-# Work in progress
+# 1824
 
-* [18AL](18AL) - in production
-* [18MEX](18MEX) - minor work done, next candidate after 18AL
-* [18GA](18GA) - might be candidate after 18MEX
-* [18MS](18MS) - see 18GA
-* [18TN](18TN) - see 18GA
-* [1893](1893) - close to be ready for alpha
+* Have a lot of work with fixes to 2 and 3 players - see document about which branch
+** gTrains fix
 
-# Paused
+# 18SJ
 
-* [18SJ (Prototype by Örjan Wennman)](https://github.com/perwestling/18xx/wiki/18SJ-(Prototyp:-%C3%96rjan-Wennman))
+* Change map from landscape to portrait - make it prototype
 
-# Considering to work on (in the future)
+# 18RHL
 
-* 1849
+* Check new version for updates 
+* Can I get tile 949 (special tile) to rotate?
+* Prototype variants
 
+# 18RLA
+
+* Make an implementation breakdown
